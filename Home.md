@@ -1,1 +1,1 @@
- [2.Etapp](https://github.com/ReinhardVuks/boto/wiki/2.etapp)
+ [2.Etapp](https://github.com/ReinhardVuks/boto/wiki/2.-Etapp)
