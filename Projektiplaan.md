@@ -16,4 +16,6 @@
 # Ajaplaneerimine
  Kokku üritame saada reedeti ning igakord panustada 3-4 h. Lisaks igaüks nii nädala sees kui nädalavahetusel 2-3h.
 
+Funktsionaalsuse realiseerimine ja tähtajad on lahendatud issuede ja milestone-ga.
+
 
