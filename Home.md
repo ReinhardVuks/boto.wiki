@@ -1,1 +1,1 @@
- *[Projektiplaan](https://github.com/ReinhardVuks/boto/wiki/Projektiplaan)
+ [Projektiplaan](https://github.com/ReinhardVuks/boto/wiki/Projektiplaan)
