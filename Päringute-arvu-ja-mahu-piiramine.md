@@ -5,3 +5,7 @@ Meie arrow-down.png pilt on 6 KB ja PageSpeed soovitab seda teha veel väiksemak
 #### Eliminate render-blocking JavaScript and CSS in above-the-fold content
 
 Me arvame, et kuna meie praegune CSS on veel üsnagi primaarne, siis peaks ikka CSSi enne ära laadima. Tulevikus tuleb kindlasti palju juurde rohkem sekundaarset CSSi, siis neid plaanime laadida pärast lehe algset laadimist.
+
+#### Add expires headers.
+
+Vajalik lisada, kuid ei saanud tööle. Apache2-s on vastav moodul aktiveeritud ning .htaccess-i on kirjutatud vajalikud laiendid, mille expires headers on muudetud.Server ei tee aga vajalike muudatusi ning seetõttu expire headers ei muutu.
