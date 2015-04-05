@@ -3,3 +3,5 @@
 [2.etapp](https://github.com/ReinhardVuks/boto/wiki/2.-etapp)
 
 [3.etapp](https://github.com/ReinhardVuks/boto/wiki/3.-Etapp)
+
+[4.etapp](https://github.com/ReinhardVuks/boto/wiki/4.-Etapp)
