@@ -1,7 +1,7 @@
 ### Kuidas kasutame?
 
-Kasutame registreerimise lehel emaili välja peal. Iga kord kui klaviatuuri nupp lastakse lahti (JavaScript keyup() funktsioon) kontrollib, kas siiamaani sisestatud sisend juba eksisteerib mõne kasutaja emailina. Kui eksisteerib, siis väljastatakse kasutajale nähtavale kohale sõnum sisuga "Already exists". Vastasel juhul kuvatakse sõnum sisuga "Available".
+Lehel "Minu Ennustused" on kolm vahelehte: "All Competitions", "Where I participate" ja "Created by me". Nende vahelehtede vahel liikudes muutub lehekülje url vastavalt sellele, mis vaheleht lahti tehti. Samuti kui kasutaja siseneb täpse lingiga meie lehele, siis on tal vastavalt url´ile vastav vaheleht lahti.
 
 ### Andmete edastamine ja käitlemine
 
-Iga klaviatuuri nupu lahti laskmise peale käivitab JavaScripti register.js fail keyup() funktsiooni. Registreerimislehe väljalt, millel id väärtus email (#email), loetakse sisse seal olev informatsioon (sisend). Kui väli tühi, siis html ei muutu. Vastasel juhul vaadatakse, kas htmli formi meetodiks oli "POST" ning käivitatakse ajax_checking.php. See fail omakorda kutsub välja funktsiooni checkEmail(), mis muudab htmli natuke (loob htmli spani vajalikku kohta koos sõnumiga). Selle funktsiooni luuakse ühendus andmebaasiga. Seejärel päritakse andmebaasilt kõik read, kus väljalt loetud info võrdub (kuna meil on email unikaalne, siis saab tagastada see päring ainult ühe rea). Kui päringuga tagastatakse rida, siis luuakse htmli lehele spani sõnumiga "Already exists". Kui päringuga ei tagastatud ühtegi rida, siis luuakse htmli lehele span sõnumiga "Available".
+Tehtud HTML5 poolt pakutava funktsiooni nimega "pushState" poolt. Tänu sellele liigub vastavate vahelehtede informatsioon koos seisunditega (statedega) edasi. Lisaks vastavale informatsioonile kuvatakse ja mittekuvatakse õiged tabelid.
