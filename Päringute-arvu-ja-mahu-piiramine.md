@@ -9,4 +9,4 @@ Me arvame, et kuna meie praegune CSS on veel üsnagi primaarne, siis peaks ikka 
 #### Add expires headers.
 
 Vajalik lisada, kuid ei saanud tööle. Apache2-s on vastav moodul aktiveeritud ning .htaccess-i on kirjutatud vajalikud laiendid, mille expires headers on muudetud.Server ei tee aga vajalike muudatusi ning seetõttu expire headers ei muutu.<br><br>
-EDIT: Add expires headers nüüd lahendatud. Viga oli selles, et Azure ei  aksepteeri .htaccess faili. Selle asemel kasutusel web.config fail.
+**EDIT: Add expires headers nüüd lahendatud. Viga oli selles, et Azure ei  aksepteeri .htaccess faili. Selle asemel kasutusel web.config fail.**
