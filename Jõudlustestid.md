@@ -6,10 +6,10 @@ See pilt illustreerib kõige paremini seda, kuidas kasutajate arvu suurenedes ei
 
 Kasutajate arv ei mõjuta korduste õnnestumiste või ebaõnnestumiste arvu ega osakaalu.
 
-![](https://github.com/ReinhardVuks/boto/blob/master/images/j3.png)
+![](https://github.com/ReinhardVuks/boto/blob/master/images/J3.PNG)
 
 Aktiivsete kasutajate tõusuga tõuseb ka ülekandekiirus ja päringute arv.
 
-![](https://github.com/ReinhardVuks/boto/blob/master/images/j4.png)
+![](https://github.com/ReinhardVuks/boto/blob/master/images/J4.PNG)
 
 Mälu kasutuse suurenedes ei suurene lehtede laadimise aeg.
