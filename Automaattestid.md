@@ -12,4 +12,4 @@ Testimiseks kasutasime Selenium IDE 2.9.0 Mozilla Firefox-i pluginat
 
 **Viiendaks** testiks on see, et kontrollitakse kas ka täpselt see sama ennustus, mis just loodi tekkis "minu ennustuste" tabelisse. Kõige pealt luuakse ennustus, ning ennustuse nimi jäetakse meelde. Pärast eduka ennustuse loomist minnakse tagasi "minu ennustuste" lehele, ning otsitakse tabelist, kas salvestatud nimi leidub tabelis. Kui nimi leidub, siis on test edukalt läbitud. Meie test töötas.
 
-
+Seleniumiga avatav testifile on siin: [test_file](https://www.upload.ee/files/4741037/bototest2.html)
