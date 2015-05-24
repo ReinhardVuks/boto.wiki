@@ -7,3 +7,5 @@
 [4.etapp](https://github.com/ReinhardVuks/boto/wiki/4.-Etapp)
 
 [5.etapp](https://github.com/ReinhardVuks/boto/wiki/5.-etapp)
+
+[7.etapp](https://github.com/ReinhardVuks/boto/wiki/7.-etapp)
